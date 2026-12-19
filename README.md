@@ -54,3 +54,5 @@
 本仓库采用清晰的双开源许可，无 SIL OFL 1.1 混用：
 - **汉字与手绘中文标点**：基于 Make Me a Hanzi 笔画中轴几何，遵循 **Arphic Public License (1999)**。
 - **拉丁字母与数字**：取自 DejaVu Serif，遵循 **Bitstream Vera License / Public Domain**。
+
+> **协议一句话**：汉字 Arphic PL 1999，西文 DejaVu Serif（Bitstream Vera 条款）。嵌入 app 免授权，商用亦可，保留 LICENSE 与版权声明即可。改字体再分发，须同协议开放并注明改动。只用不改，你的 app 代码协议不受影响。
