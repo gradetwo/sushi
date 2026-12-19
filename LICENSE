@@ -1,0 +1,16 @@
+Dongpo Calligraphy (苏轼行书) — Dual Open-Source License
+============================================================
+
+1. CJK Ideographs & Handcrafted Calligraphic Punctuation (9,874 Hanzi)
+   Derived from stroke-median geometry of Make Me a Hanzi (originally derived
+   from Arphic Technology's UKai / UMing fonts).
+   Licensed under the Arphic Public License (1999).
+   You may freely use, copy, modify, embed, and redistribute these fonts for
+   personal or commercial projects, provided this copyright and license notice
+   is retained in derivative works.
+
+2. ASCII, Latin & Tabular Digits (U+0020–U+007E, typographic punctuation)
+   Derived from DejaVu Serif (Bitstream Vera Fonts).
+   Licensed under the Bitstream Vera License / Public Domain.
+
+No SIL OFL 1.1 components are mixed into this repository.

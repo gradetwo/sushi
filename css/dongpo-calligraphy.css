@@ -1,0 +1,54 @@
+/* Dongpo Calligraphy V9.0 — https://sushi.wangda.today */
+@font-face {
+  font-family: "Dongpo Xingkai Text";
+  src: url("../fonts/woff2/DongpoXingkai-Text.woff2") format("woff2"),
+       url("../fonts/ttf/DongpoXingkai-Text.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dongpo Xingkai";
+  src: url("../fonts/woff2/DongpoXingkai-Regular.woff2") format("woff2"),
+       url("../fonts/ttf/DongpoXingkai-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dongpo Xingkai";
+  src: url("../fonts/woff2/DongpoXingkai-Bold.woff2") format("woff2"),
+       url("../fonts/ttf/DongpoXingkai-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dongpo Xingshu";
+  src: url("../fonts/woff2/DongpoXingshu-Regular.woff2") format("woff2"),
+       url("../fonts/ttf/DongpoXingshu-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dongpo Xingshu";
+  src: url("../fonts/woff2/DongpoXingshu-Bold.woff2") format("woff2"),
+       url("../fonts/ttf/DongpoXingshu-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.dongpo-vertical {
+  writing-mode: vertical-rl;
+  font-feature-settings: "calt" 1, "vkrn" 1, "vert" 1, "vhal" 1;
+}
+
+.dongpo-horizontal {
+  font-feature-settings: "calt" 1, "kern" 1, "palt" 1;
+}
