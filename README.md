@@ -1,4 +1,4 @@
-# 苏轼行书 · Dongpo Calligraphy (V9.0)
+# 苏轼行书 · Dongpo Calligraphy (V9.1)
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-sushi.wangda.today-8a2e24)](https://sushi.wangda.today)
 [![License](https://img.shields.io/badge/License-Arphic%20PL%201999%20%2B%20Bitstream%20Vera-2f5d50)](./LICENSE)
@@ -9,7 +9,7 @@
 - **在线体验与竖排手卷实测**：[https://sushi.wangda.today](https://sushi.wangda.today)
 - **开源仓库**：[https://github.com/gradetwo/sushi](https://github.com/gradetwo/sushi)
 
-![苏轼行书 V9.0 五字重样张](./specimens/Dongpo_V9_Family_Specimen.png)
+![苏轼行书 V9.1 五字重样张](./specimens/Dongpo_V9_Family_Specimen.png)
 
 ## 字体家族与实测指标
 

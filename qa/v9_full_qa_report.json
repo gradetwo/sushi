@@ -1,5 +1,5 @@
 {
-  "version": "9.000",
+  "version": "9.100",
   "mmah_hanzi": 9574,
   "extra_composed_hanzi": 300,
   "total_hanzi": 9874,
@@ -91,5 +91,9 @@
       "build_sec": 206.4
     }
   },
-  "total_build_sec": 528.5
+  "total_build_sec": 528.5,
+  "v9_1_fixes": [
+    "GF 0023-2020 stroke-order reorder applied for 必 ([2,1,0,3,4]) and 兜 ([2,3,4,5,6,0,1,7,8,9,10])",
+    "Upgraded 「」『』 to calligraphic right-angle corner brackets (horizontal + vertical ﹁﹂﹃﹄)"
+  ]
 }
